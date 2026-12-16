@@ -1,0 +1,318 @@
+Lesson 9 Smart Rooms
+Alex P. Pentland
+In creating computer systems that can identify people and interpret their actions,
+researchers have come one step closer to building helpful home and work environments
+Imagine a house that always knows where your kids are and tells you if they are getting into trouble. Or an
+office that sees when you are having an important meeting and shields you from interruptions. Or a car that senses
+when you are tired and warns you to pull over. Scientists have long tried to design computer systems that could
+accomplish such feats. Despite their efforts, modern machines are still no match for baby-sitters or secretaries. But
+they could be.
+The problem, in my opinion, is that our current computers are both deaf and blind: they experience the world
+only by way of a keyboard and a mouse. Even multimedia machines, those that handle audiovisual signals as well as
+text, simply transport strings of data. They do not understand the meaning behind the characters, sounds and pictures
+they convey. I believe computers must be able to see and hear what we do before they can prove truly helpful. What
+is more, they must be able to recognize who we are and, as much as another person or even a dog would, make sense
+of what we are thinking.
+To that end, my group at the Media Laboratory at the Massachusetts Institute of Technology has recently
+developed a family of computer systems for recognizing faces, expressions and gestures. The technology has enabled
+us to build environments that behave somewhat like the house, office and car described above. These areas, which we
+call smart rooms, are furnished with cameras and microphones that relay their recordings to a nearby network of
+computers. The computers assess what people in the smart room are saying and doing. Thanks to this connection,
+visitors can use their actions, voices and expressions-instead of keyboards, sensors or goggles-to control computer
+programs, browse multimedia information or venture into realms of virtual reality. The key idea is that because the
+smart room knows something about the people in it, it can react intelligently to them. Working together with Pattie
+Maes and me, graduate students Trevor Darrell and Bruce M. Blumberg constructed the first smart room in 1991 at
+M.I.T. The initiative quickly grew into a collaborative experiment and now involves five such rooms, all linked by
+telephone lines, around the world: three in Boston, one in Japan and one in the U.K. (Installations are also planned
+for Paris, New York City and Dallas.)
+Each room contains several machines, none more powerful than a personal computer. These units tackle
+different problems. For instance, if a smart room must analyze images, sounds and gestures, we equip it with three
+computers, one for each type of interpretation. If greater capabilities are needed, we add more machines. Although
+the modules take on different tasks, they all rely on the same statistical method, known as maximum likelihood
+analysis: the computers compare incoming information with models they have stored in memory. They calculate the
+chance that each stored model describes the observed input and ultimately pick the closest match. By making such
+comparisons, our smart-room machines can answer a range of questions about their users, including who they are and
+sometimes even what they want.
+
+1．Where?
+Before a smart room can begin to figure out what people are doing, it needs to locate them. So graduate students
+Christopher R. Wren, Ali Azarbayejani and Darrell and I developed a system called Person Finder (Pfinder for short)
+that can track one person as he or she moves around in the room. As do our other systems, Pfinder adopts the
+
+maximum likelihood approach. First, it models the person the camera records as a connected set of blobs-two for the
+hands, two for the feet and one each for the head, shirt and pants. It describes each blob in two ways: as a distribution
+of values for the blob's color and placement, and as a so-called support map, essentially a list indicating which image
+pixels belong to the blob (pixels are "picture elements," similar to the dots that make up a television image). Next,
+Pfinder creates textured surfaces to model the background scene. Each point on one of these surfaces correlates to an
+average color value and a distribution around that mean. Whenever the camera in the smart room picks up a new
+picture in the video stream, Pfinder compares that image with the models it has made and with other references as
+well. To start, the system guesses what the blob model should look like in the new image. If, for example, a person's
+upper body was moving to the right at one meter per second a tenth of a second ago, then Pfinder will assume that the
+center of the upper body blob has moved a tenth of a meter to the right. Such estimates are also checked against
+typical patterns of movement that we have derived from testing the system on thousands of people. For instance, we
+know that blobs corresponding to the torso must move slowly, whereas those relating to hands and feet generally
+move much faster.
+Predictions finished, Pfinder then measures the chance that each pixel in the new image belongs to each blob. It
+does so by subtracting the pixel's color and brightness values from each blob's mean color and brightness values. It
+compares the result with each blob's distribution to determine how likely it is that the difference happened by chance.
+If, for example, the brightness difference between a pixel and a blob were 10 percent, and the blob's statistics said
+that such a difference happened only 1 percent of the time, the chance that the pixel belonged to the blob would be a
+mere one in 100. Shadows present a minor problem in that they cause brightness differences that have nothing to do
+with the probability that some pixel belongs to some blob. So Pfinder searches out shadows, areas that are darker
+than expected, and evens out their color hue and saturation using the area's overall brightness.
+Pfinder must also overcome slight changes in the lighting or arrangement of objects in the room, either of which
+might make it place certain pixels in the wrong models. To avoid this difficulty, the system continuously updates the
+pixels that are visible behind the user, averaging the old color information with the new. In this way, it keeps track of
+changes that occur, for instance, when the user moves a book and thus alters the scene in two places: where the book
+was and where it now is. After completing these various calculations and compensations, Pfinder at last assigns each
+pixel in the new image to the model that most likely contains it. Finally, it updates the statistics describing the blob
+model and the background scene, as well as those anticipating which way the blobs will move.
+
+2．Who and How?
+Aside from knowing where people are, a smart room must also know who they are and what they are saying.
+Many workers have invented algorithms that allow computers to understand speech. Virtually all those systems work
+well only when the user wears a microphone or sits near one. A room that interpreted your actions only when you
+stood in a particular spot would not seem so smart. So graduate students Sumit Basu and Michael Casey and I looked
+for another solution---one that would let a computer decode a user's speech as he or she moved freely about some
+room, even if the room were quite noisy. Our end product takes advantage of the fact that Pfinder follows the user's
+position at all times. Borrowing this information, the speech-recognition system electronically "steers" an array of
+fixed microphones so that they reinforce only those sounds coming from the direction of the user's mouth. It is an
+easy job. Because sound travels at a fixed speed, it arrives at different locations at slightly different times. So each
+sound location yields a different pattern of time delays. Thus, if the system takes the outputs from a fixed array of
+microphones and adds them to time delays that characterize a certain location, it can reinforce the sound from that
+location. Then it need only compare the sound with those of known words until a match is found.
+A smart room must also know who is speaking in it or to it. To act with seeming intelligence, it is absolutely
+vital that a system know its users' identity. Who gives a command is often as important as the command itself. The
+
+fastest way to identify someone may well be to recognize his or her face. So we developed a system for our rooms to
+do just that. To employ the maximum likelihood approach, this system first needed to build models of all the faces it
+"knew." Working with M.I.T. graduate students Matthew A. Turk and Baback Moghaddam, we found that it was
+important to focus on those features that most efficiently described an entire set of faces. We used a mathematical
+technique called eigenvector analysis to describe those sets, dubbing the results "eigenfaces." To model a face, the
+system determined how similar that face was to each eigenface.
+The strategy has worked well. When the camera detects a person, the identifying system extracts his or her
+face-located by Pfinder-from the surrounding scene and normalizes its contrast. The system then models the face in
+terms of what similarities it bears to the eigenfaces. Next, it compares the model with those of known people. If any
+of the similarity scores are close, the system assumes that it has identified the user. Using this method, our smart
+rooms have accurately recognized individual faces 99 percent of the time amid groups of several hundred.
+Facial expression is almost as important as identity. A teaching program, for example, should know if its
+students look bored. So once our smart room has found and identified someone's face, it analyzes the expression. Yet
+another computer compares the facial motion the camera records with maps depicting the facial motions involved in
+making various expressions. Each expression, in fact, involves a unique collection of muscle movements. When you
+smile, you curl the corners of your mouth and lift certain parts of your forehead; when you fake a smile, though, you
+move only your mouth. In experiments conducted by scientist Irfan A. Essa and me, our system has correctly judged
+expressions-among a small group of subjects-98 percent of the time.
+
+3．What?
+Recognizing a person's face, expression and speech is just the first step. For houses, offices or cars to help us,
+they must be able to put these basic perceptions in context. The same motions, after all, can be interpreted quite
+differently depending on what the person making them intends. When you drive a car, for example, you sometimes
+take your foot from the gas pedal because you want to slow down. But you do the same when you get ready to make
+a turn. The difference is that in preparing for a turn, you adjust the steering wheel as you move your foot. So a
+computer system would need to consider how your movements had changed over time, in combination with other
+movements, to know what you were doing at any one moment.
+In designing such a system, we borrowed ideas from the scientists working on speech recognition. They model
+individual words as sequences of sounds, or, as they call them, internal states. Each word has a characteristic
+distribution of internal states, which are sometimes phonemes (the smallest distinguishable units of speech) and
+sometimes just parts of phonemes. A computer system tries to identify words by comparing the sequence of sounds
+they contain with word models and then selecting the most likely matches.
+We generalized this approach in the hope of determining people's intentions from their movements. We devised
+a computer system that can tell, for example, whether a person with one arm extended is pointing or merely
+stretching. The system recognizes the action involved in pointing by referring to a model having three internal states:
+raise the hand, hold it steady and return it quickly. The system sees stretching as one continuous movement. So by
+observing these internal states-characterized by the acceleration of the hand and the direction of its movement-our
+system works out what someone is doing.
+To date, we have built several different systems for interpreting human actions in this way. The simplest allow
+people to use their body to control virtual environments. One such application is the Artificial Life Interactive Video
+Environment (ALIVE), a joint project of Maes's group and my own. ALIVE utilizes the smart room's description of
+the user's shape to place a video model of the user into a virtual-reality scene, where computer-generated life-forms
+reside. These virtual critters analyze information about a user's gestures, sounds and positions to decide how to
+interact with him or her. Silas the virtual dog, for example, plays fetch.
+
+When a smart-room user mimics the motions involved in picking up and throwing Silas's virtual ball, the dog
+sees the video image in the ALIVE environment do the same and gets ready to chase after its toy. Silas also sits and
+rolls over on command. The smart room's output can be put to work in an even more direct manner. The user's body
+position can be mapped into a control space of sorts so that his or her sounds and gestures change the operating mode
+of a computer program. Game players, for example, have used this interface, instead of a joystick or trackball, to
+navigate three-dimensional virtual environments. If opponents appear on the left, the player need only turn to the left
+to face them; to fire a weapon, the player need only say, "Bang."
+
+4．Why?
+Virtual-reality games aside, many more practical applications of smart-room technology exist. Consider
+American Sign Language (ASL), a set of sophisticated hand gestures used by deaf and mute people. Because the
+gestures are quite complex, they offer a good test of our room's abilities. Hence, graduate student Thad Starner and I
+set out to build a system for interpreting ASL. We first built models for each sign, observing many examples of the
+hand motions involved, as described by Pfinder. We found that if we compared these models with Pfinder's models
+of an actual user while he or she was signing, we could translate a 40-word subset of ASL in real time with an
+accuracy rate of 99.2 percent. If we can increase the size of the vocabulary that our system understands-and it seems
+very likely that we will be able to do so-it may be possible to create interfaces for deaf people as reliable as the
+speech-recognition systems that are now being introduced for people who can hear. Automobile drivers, too, stand to
+benefit from smart-room technology. In many parts of the U.S., the average worker spends 10 hours a week in a car.
+More than 40,000 motorists die in traffic accidents each year, the majority of which can be attributed to driver error.
+So together with Andy Liu, a scientist at Nissan Cambridge Basic Research, we have been building a smart-room
+version of a car interior. The ultimate goal is to develop a vehicle that can monitor what the driver is doing and
+provide useful feedback, such as road directions, operating instructions and even travel warnings. To compile a set of
+driving models-including what actions people took when they were passing, following, turning, stopping,
+accelerating or changing lanes-we observed the hand and leg motions of many drivers as they steered their way
+through a simulated course. We used the resulting models to classify a test driver's action as quickly as possible.
+Surprisingly, the system could determine what the driver was doing almost as soon as the action had started. It
+classified actions with an accuracy of 86 percent within 0.5 second of the start of an action. Given two seconds, the
+accuracy rose to 97 percent.
+We have shown that, at least in simple situations, it is possible to track people's movements, identify them and
+recognize their expressions in real time using only modest computational resources. By combining such capabilities,
+we have built smart rooms in which, free from wires or keyboards, individuals can control computer displays, play
+with virtual creatures and even communicate by way of sign language. Such perceptual intelligence is already
+beginning to spread to a wider variety of situations. For instance, we are now building prototypes of eyeglasses that
+recognize your acquaintances and whisper their names in your ear. We are also working on television screens that
+know when people are watching them. And we plan to develop credit cards that can recognize their owners and so
+know when they have been stolen.
+Other research groups at the Media Lab are working to grant our smart rooms the ability to sense attention and
+emotion and thereby gain a deeper understanding of human actions and motivations. Rosalind W. Picard hopes to
+devise a system that can tell when drivers or students are not paying attention. Aaron Bobick is writing software to
+interpret the human motions used in sports-imagine a television camera that could discriminate between two football
+plays, say, a quarterback sneak and an end run, and follow the action. As smart-room technology develops even
+further, computers will come to seem more like attentive assistants than insensible tools. In fact, it is not too
+
+far-fetched to imagine a world in which the distinction between inanimate and animate objects actually begins to
+blur.
+Vocabulary:
+1. kid: n.哄骗, 取笑, 开玩笑, 小孩, 小山羊; v.哄骗, 取笑, 开玩笑, 欺骗。
+2. baby-sitter: n.代人临时照看婴孩者。
+3. audiovisual: n.(常用复数)视听设备,视听教材; adj.视听的。
+4. goggle: n.眼睛睁视, (复数)风镜, 护目镜; adj.睁眼的, 瞪眼的; vi.眼珠转动, 瞪眼看; vt.使瞪眼。
+5. tackle: n.工具, 滑车, 用具, 装备, 扭倒; vt.固定, 应付(难事等), 处理, 抓住; vi.捉住, 扭住。
+6. statistical: adj.统计的, 统计学的。
+7. blob; n.一滴, 水滴, 斑点; vt.溅污。
+8. textured: adj.织地粗糙的, 手摸时有感觉的, 有织纹的。
+9. correlate: vt.使相互关联; vi.和...相关。
+10. torso; 未完成的(不完整的)作品,残缺不全的东西。
+11. hue: n.色调, 样子, 颜色, 色彩, 叫声, 大声叫喊, 大声反对。
+12. saturation: n.饱和(状态), 浸润, 浸透, 饱和度。
+13:.compensation: n.补偿, 赔偿。
+14. anticipate: vt.预期, 期望, 过早使用, 先人一着, 占先; v.预订, 预见, 可以预料。
+15. pedal: n.踏板; v.踩...的踏板。
+16. phoneme: n.[语]音位, 音素。
+17. dimensional: adj.空间的。
+18. prototype: n.原型。
+19. insensible: adj.无知觉的, 无同情心的, 硬心肠的, 麻木不仁的。
+20. blur: v.涂污, 污损(名誉等), 把(界线,视线等)弄得模糊不清, 弄污; n.污点。
+
+Important sentences
+1. The computers assess what people in the smart room are saying and doing. Thanks to this connection, visitors
+can use their actions, voices and expressions-instead of keyboards, sensors or goggles-to control computer
+programs, browse multimedia information or venture into realms of virtual reality.
+分析：注意破折号中间的插入语“instead of keyboards, sensors or goggles”，第二句句子框架为：Visitors can
+use A to do something。
+翻译：计算机来判断智能房间中的人在说什么，做什么。由于有了这个媒介，来访者可以使用动作、声
+音和表情，而不是键盘、传感器或视镜，来控制计算机程序、浏览多媒体信息，或是在虚拟现实世界里
+探险。
+2. Although the modules take on different tasks, they all rely on the same statistical method, known as maximum
+likelihood analysis: the computers compare incoming information with models they have stored in memory.
+分析：
+“maximum likelihood analysis”可译为“最大似然法”。
+翻译：尽管这些模块有不同的任务，但它们都依赖同样的统计学方法，极大似然法：计算机把输入的信
+息和存储器中已有的模型进行匹配。
+3. It describes each blob in two ways: as a distribution of values for the blob's color and placement, and as a
+so-called support map, essentially a list indicating which image pixels belong to the blob (pixels are "picture
+elements," similar to the dots that make up a television image).
+分析：
+“essentially a list indicating which image pixels belong to the blob”为“support map”的同位语。
+翻译：它用两种方法描述每一个块的属性：一种方法是描述这个块的颜色和位置的值的分布，另一种方
+
+4.
+
+5.
+
+6.
+
+7.
+
+法是所谓的支持图，本质上是一张表，它描述哪一个图像像素属于这个块（像素是“图像元素”
+，这同组
+成电视图像中的点相似）
+。
+If, for example, the brightness difference between a pixel and a blob were 10 percent, and the blob's statistics
+said that such a difference happened only 1 percent of the time, the chance that the pixel belonged to the blob
+would be a mere one in 100.
+分析：注意“If, for example, the…”句子结构的使用。
+翻译：举例来说，如果一个像素和一个块之间的亮度差为 10%，而且块的统计数值说明了当时这个差的
+发生率仅为 1%，则这个像素属于这个块的机会只有 1%。
+Borrowing this information, the speech-recognition system electronically "steers" an array of fixed microphones
+so that they reinforce only those sounds coming from the direction of the user's mouth.
+分析：注意理解带引号的谓语动词“steer”含义，该词的字面含义为“引导，驾驶”
+。
+翻译：借助于这种信息，语音识别系统电子化的“控制”由固定麦克风组成的矩阵，加强从用户嘴巴方
+向传来的声音。
+If we can increase the size of the vocabulary that our system understands--and it seems very likely that we will
+be able to do so--it may be possible to create interfaces for deaf people as reliable as the speech-recognition
+systems that are now being introduced for people who can hear.
+分析：注意破折号中间的成分为“插入语”，在分析句子结构可忽略其存在。
+翻译：如果我们能往系统里加入系统可识别的词汇—很有可能我们会这样做—我们就有可能开发出与目
+前为正常人开发的接口一样可靠的聋哑人语音识别系统。
+We have shown that, at least in simple situations, it is possible to track people's movements, identify them and
+recognize their expressions in real time using only modest computational resources.
+分析：两个逗号之间“at least in simple situations”为插入语。That 引导的宾语从句中 it 为形式主语，实
+际主语为动词不定式短语“to track…, identify…and recognize…”
+翻译：我们已经说明，至少在简单情况下，借助于有限的计算资源就有可能实时地追踪人们的行动，确
+认他们的身份并识别他们的表情。
+
+Questions and Answers:
+1. Alex P. Pentland thinks that our current computers are both deaf and blind because:（ ）
+A. our current computers cannot see or hear;
+B. our current computers cannot understand datas;
+C. our current computers just take mouse and keyboard as input;
+D. our current computers can just handle audiovisual signals as well as text;
+2. Alex P. Pentland’s system can not recognize people’s: （ ）
+A. faces;
+B. expressions;
+C. body temperature;
+D. gestures;
+3. which of flowing is not the factor Alex P. Pentland’s system helps visitors to control computer programs, browse
+multimedia information or venture into realms of virtual reality: （ ）
+A. actions;
+B. voices;
+C. expressions;
+
+D. gestures;
+4. In the paragraph “Each room contains”, “these units tackle different problems” means: （ ）
+A. one machine for voice, one for movement, one for images;
+B. two for voice, one for images;
+C. two for images, one for voice;
+D. none above;
+5. Pfinder adopts the maximum likelihood approach using:（ ）
+A. blobs;
+B. dots;
+C. pixels;
+D. drops;
+6. the relationship between pixels and blobs, dots and pixels is: （ ）
+A. dots belong to pixels;
+B. pixels belong to blobs;
+C. blobs belong to dots;
+D. pixels belong to dots;
+7. Pfinder must also overcome slight changes in the lighting or arrangement of objects in the room by:（ ）
+A. the system continuously updates the pixels that are visible behind the user;
+B. the system continuously updates the brightness behind the user;
+C. the system continuously updates old color information with the new;
+D. the system continuously updates the background scene behind the user;
+8. Our end product takes advantage of the fact that Pfinder follows the user's position at all times because: （ ）
+A. allow computers to understand speech;
+B. reinforce only those sounds coming from the direction of the user's mouth.;
+C. follows the user's position at all times;
+D. decode a user's speech as he or she moved freely about some room;
+9. to identify someone, Pfinder uses the technology of:
+（ ）
+A. eigenvector analysis;
+B. matrix analysis;
+C. vector analysis;
+D. inertia alaysis;
+10. In the paragraph” When a smart-room user mimics…”, when you play a three dimensional game, let’s suppose a
+ball flies to you and if you want to get it, you should: （ ）
+A. run and catch it;
+B. stand to catch it;
+C. stand but do nothing else.;
+D. run but do nothing else;
+Problerms
+1. Why does the author think “our current computers are both deaf and blind”?
+2. How does the Pfinder use the “maximum likelihood approach” to locate the people in the smart room?
+
+

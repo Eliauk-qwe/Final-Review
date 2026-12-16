@@ -1,0 +1,270 @@
+Lesson 3 The Internet of Things
+You've likely heard the phrase "Internet of Things" — or IoT — at some point, but you might
+also be scratching your head figuring out what it is or what it means.
+The IoT refers to the connection of devices (other than typical fare such as computers and
+smartphones) to the Internet. Cars, kitchen appliances, and even heart monitors can all be
+connected through the IoT. And as the Internet of Things grows in the next few years, more
+devices will join that list.
+Below, we've provided a glossary defining the Internet of Things:
+ Internet of Things: A network of internet-connected objects able to collect and exchange
+data using embedded sensors.
+ Internet of Things device: Any stand-alone internet-connected device that can be
+monitored and/or controlled from a remote location.
+ Internet of Things ecosystem: All the components that enable businesses, governments,
+and consumers to connect to their IoT devices, including remotes, dashboards, networks,
+gateways, analytics, data storage, and security.
+ Entity: Includes businesses, governments, and consumers.
+ Physical layer: The hardware that makes an IoT device, including sensors and
+networking gear.
+ Network layer: Responsible for transmitting the data collected by the physical layer to
+different devices.
+ Application layer: This includes the protocols and interfaces that devices use to identify
+and communicate with each other.
+IoT Predictions, Trends, and Market
+Business Insider expects there will be more than 24 billion IoT devices on Earth by 2020.
+That's approximately four devices for every human being on the planet. And as we approach that
+point, $6 billionwill flow into IoT solutions, including application development, device hardware,
+system integration, data storage, security, and connectivity. But that will be money well spent, as
+those investments will generate $13 trillion by 2025.[1] Who will reap these benefits? There are
+three major entities that will use IoT ecosystems: consumers, governments, and businesses.
+IoT Industries
+Several environments within the three groups of consumers, governments, and ecosystems
+will benefit from theIoT. These include:
+Manufacturing
+
+Transportation
+
+Defense
+
+Agriculture
+
+Infrastructure
+
+Retail
+
+Logistics
+
+Banks
+
+Oil, gas, and mining
+
+Insurance
+
+Connected Home
+
+Food Services
+
+Utilities
+
+Hospitality
+
+Healthcare
+
+Smart Buildings
+
+IoT Security & Privacy
+As devices become more connected thanks to the IoT, security and privacyhave become the
+primary concern among consumers and businesses. In fact, the protection of sensitive data ranked
+as the top concern (at 36% of those polled) among enterprises, according to the 2016 Vormetric
+Data Threat Report.
+
+Cyber attacks are also a growing threat as more connected devices pop up around the globe.
+Hackers could penetrate connected cars, critical infrastructure, and even people's homes. As a
+result, several tech companies are focusing on cyber security in order to secure the privacy and
+safety of all this data.
+The above section comes from http://www.oakwoodsys.com/beginners-guide-internet-things/.
+
+The Internet of Things Is Far Bigger Than Anyone Realizes (This section is come from
+WIRED)
+When people talk about “the next big thing,” they’re never thinking big enough. It’s not a
+lack of imagination; it’s a lack of observation. I’ve maintained that the future is always within
+sight, and you don’t need to imagine what’s already there.
+The Internet of Things revolves around increased machine-to-machine communication; it’s
+built on cloud computing and networks of data-gathering sensors; it’s mobile, virtual, and
+instantaneous connection; and they say it’s going to make everything in our lives from streetlights
+to seaports “smart.”
+But here’s what I mean when I say people don’t think big enough. So much of the chatter has
+been focused on machine-to-machine communication (M2M): devices talking to devices. But a
+machine is an instrument, it’s a tool, it’s something that’s physically doing something. When we
+talk about making machines “smart,” we’re not referring strictly to M2M. We’re talking about
+sensors.
+A sensor is not a machine. It doesn’t do anything in the same sense that a machine does. It
+measures, it evaluates; in short, it gathers data. The Internet of Things really comes together with
+the connection of sensors and machines. That is to say, the real value that the Internet of Things
+creates is at the intersection of gathering data and leveraging it. All the information gathered by all
+the sensors in the world isn’t worth very much if there isn’t an infrastructure in place to analyze it
+in real time.[2]
+Cloud-based applications are the key to using leveraged data. The Internet of Things doesn’t
+function without cloud-based applications to interpret and transmit the data coming from all these
+sensors. The cloud is what enables the apps to go to work for you anytime, anywhere.
+Let’s look at one example. In 2007, a bridge collapsed in Minnesota, killing many people,
+because of steel plates that were inadequate to handle the bridge’s load. When we rebuild bridges,
+we can use smart cement: cement equipped with sensors to monitor stresses, cracks, and warpages.
+This is cement that alerts us to fix problems before they cause a catastrophe. And these
+technologies aren’t limited to the bridge’s structure.
+If there’s ice on the bridge, the same sensors in the concrete will detect it and communicate
+the information via the wireless internet to your car. Once your car knows there’s a hazard ahead,
+it will instruct the driver to slow down, and if the driver doesn’t, then the car will slow down for
+him. This is just one of the ways that sensor-to-machine and machine-to-machine communication
+can take place. Sensors on the bridge connect to machines in the car: we turn information into
+action.
+You might start to see the implications here. What can you achieve when a smart car and a
+smart city grid start talking to each other? We’re going to have traffic flow optimization, because
+instead of just having stoplights on fixed timers, we’ll have smart stoplights that can respond to
+changes in traffic flow.[3] Traffic and street conditions will be communicated to drivers, rerouting
+
+them around areas that are congested, snowed-in, or tied up in construction.
+So now we have sensors monitoring and tracking all sorts of data; we have cloud-based apps
+translating that data into useful intelligence and transmitting it to machines on the ground,
+enabling mobile, real-time responses. And thus bridges become smart bridges, and cars smart cars.
+And soon, we have smart cities, and….
+Okay. What are the advantages here? What are the savings? What industries can this be
+applied to?
+Here’s what I mean when I say people never think big enough. This isn’t just about money
+savings. It’s not about bridges, and it’s not about cities. This is a huge and fundamental shift.
+When we start making things intelligent, it’s going to be a major engine for creating new products
+and new services. Of all the technology trends that are taking place right now, perhaps the biggest
+one is the Internet of Things; it’s the one that’s going to give us the most disruption as well as the
+most opportunity over the next five years.
+Most exciting applications: How the 'Internet of Things' Will Change Everything (by Mark
+Harris)
+We’re all familiar with the Internet, and the way it connects humans to one another and to
+vast amounts of data. But computer visionaries foresee the day when not just humans but all our
+devices are connected to each other via the Internet.
+This so-called “Internet of Things” (IoT) would make possible all manner of transformative
+technologies, from digital sensors that allow crops to report when they are thirsty or under attack
+by insects to parking spaces that alert us when they’re available to tiny implants that continuously
+monitor our health as we go about our lives.[4]That long-anticipated day is still a ways off, because
+at this point the Internet of Things might more accurately be described as an Internet of Costly
+Things.[5]
+“Today’s radio technologies cost at least $4, making them too expensive for embedding into
+objects at scale,” says Dr. Joshua Smith, a professor of computer science at the University of
+Washington in Seattle and a leading expert on wireless systems. The high cost comes not just from
+the radio transmitters needed for systems like Wi-Fi and Bluetooth but also from the batteries they
+need for power.
+So Smith and his team set out to build a low-cost communications system that doesn’t need
+batteries or the energy they provide.
+Communicating without energy might sound impossible. But it isn’t — consider a
+shipwrecked sailor who signals rescuers by reflecting sunlight from a mirror. Smith and his
+colleagues have developed a so-called “backscatter” system that works in a similar way: a tiny
+antenna either absorbs or reflects radio waves from a transmitter, such as a normal household wi-fi
+router. This creates a faint but distinctive echo of the original signal that can be detected and
+decoded by a receiver even over significant distances.[6] “What you’d like to have is thousands of
+devices that are extremely low power, potentially battery-free, and able to communicate at long
+range,” Smith says. In arecent paper, his team demonstrated a backscatter chip that could send
+information to a receiver as far away as a mile and three-quarters. That’s far enough to work
+across all but the biggest farms, not to mention throughout a family home or even a large office.
+Because they have no power-hungry transmitter, Smith says, backscatter devices can get all
+the energy they need from thin air — or, rather, from the radio and TV broadcasts that fill it. At
+
+home, that could mean a single wi-fi router talking to dozens of tiny devices mounted on fridges,
+doorbells, and the like. How about a smart coffee mug that tells you when your favorite beverage
+is getting cold? And out in the world, the IoT could save crops or bust traffic jams.
+Smith says the backscatter chips could be manufactured for less than a quarter apiece. He
+thinks that should be inexpensive enough to unlock dozens of IoT applications, including smart
+homes that heat or light rooms only when humans were present and bridges that signal when
+they’re about to fail.
+But Smith is convinced that the most exciting uses for the technology will be medical. In a
+recent experiment, his team built backscatter into a soft contact lens and placed it in contact lens
+fluid to simulate being in an eye. A receiver was able to pick up data from the lens from across a
+room.
+Both Google and Apple have worked on medical contact lenses for detecting blood sugar
+levels from tears. In the future, these could enable diabetics to avoid painful and inconvenient
+blood tests.
+Smith’s team also made a prototype skin sensor to be worn as a sticker. Such a wireless
+sensor would enable simple, continuous monitoring of vital signs like temperature, sweat, and
+cardiac activity. Or imagine an implant that could warn medical staff it was malfunctioning.
+Though Smith previously demonstrated making phone calls and even sending video over
+backscatter, he is now concentrating on perfecting IoT devices like these that generate only
+trickles of data. “But when you add together thousands of sensors, the net amount of data coming
+into one reader may be quite high,” he says.
+
+Vocabulary
+1. glossary n.术语（特殊用语）表
+2. ecosystem n.生态系统
+3. dashboard n.（汽车上的）仪表盘
+4. networking gear 网络设备
+5. logistics 物流业
+6. connected home 智慧家庭
+7. transformative adj.变化的，变形的
+8. rescuer n.救援者
+9. antenna n.天线
+10. potentially adv.可能地，潜在地
+11. diabetics n.糖尿病，糖尿病患者
+12. cardiac activity 心脏活动
+13. malfunctioning adj.出故障
+14. instantaneous adj.瞬间的；即时的；猝发的
+15. chatter n.唠叨；喋喋不休
+16. catastrophe n.大灾难；大祸
+
+Important Sentences
+[1] And as we approach that point, $6 billion will flow into IoT solutions, including application
+development, device hardware, system integration, data storage, security, and connectivity. But that
+will be money well spent, as those investments will generate $13 trillion by 2025.
+当我们接近目标时，60 亿美元将流入物联网解决方案，包括应用开发，设备硬件，系统集
+
+成，数据存储，安全和链接。但这将钱花得值，这些投资将在 2025 年时产生 13 万亿美元的利润。
+[2] All the information gathered by all the sensors in the world isn’t worth very much if there
+isn’t an infrastructure in place to analyze it in real time.
+被世界上所有的传感器收集到的所有信息在没有现场的基础设施实时地分析它的情况下价
+值并不大。
+[3] We’re going to have traffic flow optimization, because instead of just having stoplights on
+fixed timers, we’ll have smart stoplights that can respond to changes in traffic flow.
+我们将会进行流量优化，因为不只有固定计时的红绿灯，我们将会有在交通流量发生变化时
+做出响应的智能红绿灯。
+[4] This so-called “Internet of Things” (IoT) would make possible all manner of transformative
+technologies, from digital sensors that allow crops to report when they are thirsty or under attack by
+insects to parking spaces that alert us when they’re available to tiny implants that continuously monitor
+our health as we go about our lives.
+这个所谓的“物联网”会使各种各样的变革性的技术成为可能，从能让庄稼报告它们什么时
+候干旱或被虫害侵扰的数字传感器到能提醒我们是否有空位的停车场，以及能够在我们生命的旅
+途中持续地监视健康状况的微小植入体。
+[5] That long-anticipated day is still a ways off, because at this point the Internet of Things might
+more accurately be described as an Internet of Costly Things.
+这个期盼已久的日子尚需时日，因为从目前来看物联网可以更精确的定义为昂贵物品的互联
+网。
+[6] Smith and his colleagues have developed a so-called “backscatter” system that works in a
+similar way: a tiny antenna either absorbs or reflects radio waves from a transmitter, such as a normal
+household wi-fi router. This creates a faint but distinctive echo of the original signal that can be
+detected and decoded by a receiver even over significant distances.
+史密斯和他的同事已经开发出来了一个所谓的“背射”系统，这个系统以类似的方式工作：
+一个小型天线吸收或者反射从发射器中发射出来的无线电信号，例如一个普通的家用 wi-fi 路由
+器。这将产生一个原始信号的微弱但独特的回波，这种回波可以被接收器检测和解码，甚至可以
+跨越很长的距离。
+Questions and Answers:
+（1）Which are right about the internet of things?( )
+A) The internet of things refers to the connection of computers and smart phones
+to the Internet
+B) The internet of Things device is any stand-alone internet-connected device that
+can be monitored and/or controlled from a remote location.
+C) The hardware that makes an IoT device is belong to the network layer of IoT.
+D) The application layer of IoT includes the protocols and interfaces that devices
+use to identify and communicate with each other
+（2）According to the paper, what are three major entities that will use IoT ecosystems?( )
+A) Consumers
+B) Governments
+C) Businesses
+D) Universities
+（3）What does the example of smart cement illuminate?( )
+A) The smart cement alerts us to fix problems before they cause a catastrophe
+
+B) The bridge’s structure limits the technology of smart cement
+C) This is the example of machine-to-machine communication
+D) Sensor connect bridge and cars.
+（4）What is the meaning when author say:“people never think big enough”( )
+A) IoT can save money
+B) IoT can manufacture smart bridge
+C) IoT can manufacture smart city
+D) IoT can achieve huge and fundamental shif
+（5）What are the prominent application areas for the IoT?( )
+A) Backscatter devices are energy harvesting devices.
+B) Backscatter devices can get all the energy they need from thin air
+C) Scientists have worked on medical contact lenses for detecting blood sugar
+levels from tears
+D) Smith’s team also made a prototype skin sensor to be worn as a sticker
+Problems:
+1.What is the IoT?
+2.Why the author believes the Internet of Things is far bigger than anyone realizes?
+3.How the 'Internet of Things' Will Change Everything?
+
+

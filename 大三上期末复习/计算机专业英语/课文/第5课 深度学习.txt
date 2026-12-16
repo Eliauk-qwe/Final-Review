@@ -1,0 +1,407 @@
+Lesson 5 Deep learning: A brief guide for practical problem solvers
+By SriSatish Ambati, InfoWorld
+SriSatish Ambati is co-founder and CEO of H2O.ai.
+
+When prediction is the goal, deep learning is faster and more efficient than other machine
+learning techniques.
+Deep learning is a rapidly growing discipline that models high-level patterns in data as
+complex multilayered networks[1].Because it is the most general way to model a problem, deep
+learning has the potential to solve the most challenging questions in machine learning and
+artificial intelligence. Companies like Microsoft and Google use deep learning to solve difficult
+problems in areas such as speech recognition, image recognition, 3-D object recognition, and
+natural language processing.
+However, deep learning requires considerable computing power to construct a useful model.
+Until recently, the cost and availability of computing limited its practical application. Moreover,
+researchers lacked the theory and experience to apply deep learning to practical problems. Given
+available time and resources, other methods often performed better.
+Today the advance of Moore’s Law has radically reduced computing costs. In addition,
+innovative algorithms provide faster and more efficient ways to train a model. With more
+experience and accumulated knowledge, data scientists also have more theory and practical
+guidance to derive value from deep learning.
+While media reports tend to focus on futuristic applications in speech and image recognition,
+data scientists are using deep learning to solve highly practical problems in all aspects of business.
+For example:
+ Payment systems providers use deep learning to identify suspicious transactions in real time.
+ Organizations with large data centers and computer networks use deep learning to mine log
+files and detect threats.
+ Vehicle manufacturers and fleet operators use deep learning to mine sensor data to predict
+part and vehicle failure.
+ Deep learning helps companies with large and complex supply chains predict delays and
+bottlenecks in production.
+With the increased availability of deep learning software and the skills to use it effectively,
+you can expect the list of commercial applications to grow rapidly in the next several years.
+The power of deep learning
+Relative to other machine learning techniques, deep learning has four key advantages:
+1. Its ability to detect complex interactions among features
+2. Its ability to learn low-level features from minimally processed raw data
+3. Its ability to work with high-cardinality class memberships
+4. Its ability to work with unlabeled data
+Taken together, these four strengths mean that deep learning can produce useful results where
+other methods fail; it can build more accurate models than other methods; and it can reduce the
+time needed to build a useful model.
+Deep learning detects interactions among variables that may be invisible on the surface.
+Interactions are the effect of two or more variables acting in combination. For example, suppose
+that a drug causes side effects in young women, but not in older women. A predictive model that
+
+incorporates the combined effect of sex and age will perform much better than a model based on
+sex alone.
+Conventional predictive modeling methods can measure these effects, but only with a lot of
+manual hypothesis testing. Deep learning detects these interactions automatically and does not
+depend on an analyst’s expertise or prior hypotheses. It also creates nonlinear interactions
+automatically and can approximate any arbitrary function with enough neurons, especially when
+deep neural networks are used[2].
+With conventional predictive analytics methods, success depends heavily on the data
+scientist’s ability to use feature engineering to prepare the data, a step that requires considerable
+domain knowledge and skill[3]. Feature engineering also takes time. Deep learning works with
+minimally transformed raw data and learns the most predictive features automatically, without
+making assumptions about the correct distribution of data[4].
+The figures below illustrate the power of deep learning. The four charts demonstrate how
+different techniques model a complex pattern. In the lower right, the chart shows how a
+Generalized Linear Model fits a straight line through the data. Tree-based methods, such as
+Random Forests and Gradient Boosted Machines, in the lower left and upper right, respectively,
+perform better than a General Linear Model. Instead of fitting a single straight line, these methods
+fit many straight lines through the data, markedly improving model “fit.” Deep learning, shown in
+the upper left, fits complex curves to the data, delivering the most accurate model.
+
+Deep learning works well with what data scientists call high-cardinality class memberships,
+a type of data that has a very large number of discrete values. Practical examples of this type of
+
+problem include speech recognition, where a sound may be one of many possible words; image
+recognition, where a particular image belongs to a large class of images; or recommendation
+engines, where the optimal item to offer can be one of many.
+Another strength of deep learning is its ability to learn from unlabeled data. Unlabeled data
+lacks a definite “meaning” pertinent to the problem at hand. Common examples include untagged
+images, videos, news articles, tweets, and computer logs. In fact, most of the data generated in the
+information economy today is unlabeled. Deep learning can detect fundamental patterns in such
+data, grouping similar items together or identifying outliers for investigation.
+Drawbacks of deep learning
+However, deep learning also has some disadvantages. Compared to other machine learning
+methods, it can be very difficult to interpret a model produced with deep learning. Such models
+may have many layers and thousands of nodes; interpreting each of these individually is
+impossible. Data scientists evaluate deep learning models by measuring how well they predict,
+treating the architecture itself as a “black box.”
+Critics sometimes object to this aspect of deep learning, but it’s important to keep in mind the
+goals of the analysis. For example, if the primary goal of the analysis is to explain variance or to
+attribute outcomes to treatments, deep learning may be the wrong method to choose[5]. However, it
+is possible to rank the predictor variables based on their importance, which is often all that data
+scientists look for. Partial dependency plots offer the data scientist an alternative way to visualize
+a deep learning model.
+Deep learning also shares other machine learning methods’ propensity to overlearn the
+training data. This means the algorithm “memorizes” characteristics of the training data that may
+or may not generalize to the production environment where the model will be used[6]. This
+problem is not unique to deep learning, and there are ways to avoid it through independent
+validation.
+Because deep learning models are complex, they require a great deal of computing power to
+build. While the cost of computing has declined dramatically, computing is not free. For simpler
+problems with small data sets, deep learning may not produce sufficient added benefit over
+simpler methods to justify the cost and time.
+Complexity is also a potential issue for deployment. Netflix never deployed the model that
+won its million-dollar prize because the engineering costs were too high. A predictive model that
+performs well with test data but cannot be implemented is useless.
+Deep learning isn’t new; the original deep learning techniques date back to the 1950s. But as
+the cost of computing has fallen, the volume of data has risen, and the technology has improved,
+interest in deep learning has surged. Able to unlock the hidden relationships in massive data sets,
+without requiring domain expertise, time-consuming feature engineering, or even extensive data
+preparation, deep learning has become a compelling approach to solving a growing array of
+business problems.
+
+Vocabulary
+1. futuristic adj. 未来派的；未来主义的
+2. suspicious adj. 可疑的；怀疑的；多疑的
+3. mine vt. 开采，采掘
+4. fleet operators 车队运营商
+5. high-cardinality 集合中元素个数多
+
+6. discrete adj. 离散的，不连续的
+7. recommendation n. 推荐；建议
+8. unlabeled adj. 未标记的
+9. pertinent adj. 相关的，中肯的
+10. outliers n. 离群值
+11. propensity n. 倾向；癖好
+12. compelling adj. 引人注目的；强制的；激发兴趣的
+
+Important Sentences
+[1] Deep learning is a rapidly growing discipline that models high-level patterns in data as
+complex multilayered networks. 深度学习是一个快速发展的学科，它用复杂的多层网络
+来模型化数据中的高级模式。
+[2] It also creates nonlinear interactions automatically and can approximate any arbitrary
+function with enough neurons, especially when deep neural networks are used.它还会自动创
+建非线性交互，可以用足够的神经元近似任意函数，特别是当使用深层神经网络的时候。
+[3] With conventional predictive analytics methods, success depends heavily on the data
+scientist’s ability to use feature engineering to prepare the data, a step that requires
+considerable domain knowledge and skill.采用传统预测分析方法，取得成功在很大程度上
+依赖于数据科学家利用特征工程准备数据的能力，这是一个需要大量领域知识和技能的
+步骤。
+[4] Feature engineering also takes time. Deep learning works with minimally transformed raw
+data and learns the most predictive features automatically, without making assumptions about
+the correct distribution of data.特征工程也需要时间。深度学习采用最小化的改变原始数
+据和自动学习最有预测力的原理来工作，不需要假设数据的正确分布。
+[5] For example, if the primary goal of the analysis is to explain variance or to attribute
+outcomes to treatments, deep learning may be the wrong method to choose.例如，如果分析
+的主要目的是解释变化的原因或者根据输出进行处理，深度学习方法可能会是错误的选
+择。
+[6] This means the algorithm “memorizes” characteristics of the training data that may or may
+not generalize to the production environment where the model will be used.这意味着算法
+“记得”训练数据的特征，这可能会也可能不会推广到将使用这个模型的生产环境中。
+Questions and Answers:
+(1) Companies like Microsoft and Google use deep learning to solve difficult problems such
+as:（
+）
+A) speech recognition
+B) image recognition
+C) 3-D object recognition
+D) natural language processing
+(2) What are the limits of deep learning in its practical application（
+）
+A) the cost and availability of computing
+B) the algorithm of deep learning is very complicated
+C) researchers lack the theory and experience to apply deep learning to practical
+problems
+D) deep learning is low execution efficiency
+
+(3) Data scientists are using deep learning to solve highly practical problems in all aspects of
+business, such as: （
+）
+A) identify suspicious transactions in real time
+B) mine log files and detect threats
+C) mine sensor data to predict part and vehicle failure
+D) predict delays and bottlenecks in production
+(4) Which following statements are belong to the power of deep learning?（
+）
+A) Deep learning detects interactions of data automatically and does not depend on
+an analyst’s expertise or prior hypotheses
+B) Deep learning do not need to make assumptions about the correct distribution
+of data
+C) Deep learning works well with high-cardinality class memberships
+D) Deep learning has the ability to learn from unlabeled data
+(5) Which following statements are belong to the drawbacks of deep learning?（ ）
+A) it can be very difficult to interpret a model produced with deep learning
+B) Deep learning is not good at to explain variance or to attribute outcomes to
+treatments
+C) Deep learning also probably to overlearn the training data
+D) Deep learning has the potential issue for deployment
+Problems:
+1.Whichpractical problems can Deep learningsolve?
+2.What’s the advantages of Deep learning?
+3.What’s the drawbacks of deep learning?
+
+reading materials
+What is Deep Learning?
+By Jason Brown leeon August 16, 2016 in Deep Learning
+Deep Learning is a subfield of machine learning concerned with algorithms inspired by the
+structure and function of the brain called artificial neural networks.
+If you are just starting out in the field of deep learning or you had some experience with
+networks some time ago, you may be confused. I know I was confused initially and so were many
+my colleagues and friends who learned and used neural networks in the 1990s and early 2000s.
+The leaders and experts in the field have ideas of what deep learning is and these specific and
+nuanced perspectives shed a lot of light on what deep learning is all about. In this paper, you will
+discover exactly what deep learning is by hearing from a range of experts and leaders in the field.
+Deep Learning is Large Neural Networks
+Andrew Ngfrom Coursera and Chief Scientist at Baidu Research formally founded Google
+Brainthat eventually resulted in the productization of deep learning technologies across a large
+number of Google services.
+In early talks on deep learning, Andrew described deep learning in the context of traditional
+artificial neural networks. In the 2013 talk titled “Deep Learning, Self-Taught Learning and
+Unsupervised Feature Learning” he described the idea of deep learning as:
+Using brain simulations, hope to:
+– Make learning algorithms much better and easier to use.
+
+– Make revolutionary advances in machine learning and AI.
+I believe this is our best shot at progress towards real AI
+The core of deep learning according to Andrew is that we now have fast enough computers
+and enough data to actually train large neural networks. When discussing why now is the time that
+deep learning is taking off at Extract Conf 2015 in a talk titled “What data scientists should know
+about deep learning“, he commented:
+very large neural networks we can now have and … huge amounts of data that we
+have access to
+He also commented on the important point that it is all about scale. That as we construct
+larger neural networks and train them with more and more data, their performance continues to
+increase. This is generally different to other machine learning techniques that reach a plateau in
+performance.
+for most flavors of the old generations of learning algorithms … performance will plateau. …
+deep learning … is the first class of algorithms … that is scalable. … performance just keeps getting
+better as you feed them more data
+He provides a nice cartoon of this in his slides:
+
+Finally, he is clear to point out that the benefits from deep learning that we are seeing in
+practice come from supervised learning.From the 2015 ExtractConf talk, he commented:
+almost all the value today of deep learning is through supervised learning or learning from
+labeled data
+Earlier at a talk to Stanford University titled “Deep Learning” in 2014 he made a similar
+comment:
+one reason that deep learning has taken off like crazy is because it is fantastic at
+supervised learning
+Andrew often mentions that we should and will see more benefits coming from the
+unsupervised side of the tracks as the field matures to deal with the abundance of unlabeled data
+available.
+Jeff Dean is a Wizard and Google Senior Fellow in the Systems and Infrastructure Group at
+Google and has been involved and perhaps partially responsible for the scaling and adoption of
+deep learning within Google. Jeff was involved in the Google Brain project and the development
+of large-scale deep learning software DistBelief and later TensorFlow.
+In a 2016 talk titled “Deep Learning for Building Intelligent Computer Systems” he made a
+comment in the similar vein, that deep learning is really all about large neural networks.
+
+When you hear the term deep learning, just think of a large deep neural net. Deep refers to the
+number of layers typically and so this kind of the popular term that’s been adopted in the press. I
+think of them as deep neural networks generally.
+He has given this talk a few times, and in amodified set of slides for the same talk, he
+highlights the scalability of neural networks indicating that results get better with more data and
+larger models, that in turn require more computation to train.
+Deep Learning is Hierarchical Feature Learning
+In addition to scalability, another often cited benefit of deep learning models is their ability to
+perform automatic feature extraction from raw data, also called feature learning.
+Yoshua Bengio is another leader in deep learning although began with a strong interest in the
+automatic feature learning that large neural networks are capable of achieving.
+He describes deep learning in terms of the algorithms ability to discover and learn good
+representations using feature learning. In his 2012 paper titled “Deep Learning of Representations
+for Unsupervised and Transfer Learning” he commented:
+Deep learning algorithms seek to exploit the unknown structure in the input distribution in
+order to discover good representations, often at multiple levels, with higher-level learned features
+defined in terms of lower-level features
+An elaborated perspective of deep learning along these lines is provided in his 2009 technical
+report titled “Learning deep architectures for AI” where he emphasizes the importance the
+hierarchy in feature learning.
+Deep learning methods aim at learning feature hierarchies with features from higher levels of
+the hierarchy formed by the composition of lower level features. Automatically learning features at
+multiple levels of abstraction allow a system to learn complex functions mapping the input to the
+output directly from data, without depending completely on human-crafted features.
+In the soon to be published book titled “Deep Learning” co-authored with Ian Goodfellow
+and Aaron Courville, they define deep learning in terms of the depth of the architecture of the
+models.
+The hierarchy of concepts allows the computer to learn complicated concepts by building them
+out of simpler ones. If we draw a graph showing how these concepts are built on top of each other,
+the graph is deep, with many layers. For this reason, we call this approach to AI deep learning.
+This is an important book and will likely become the definitive resource for the field for
+some time. The book goes on to describe multilayer perceptrons as an algorithm used in the field
+of deep learning, giving the idea that deep learning has subsumed artificial neural networks.
+The quintessential example of a deep learning model is the feedforward deep network or
+multilayer perceptron (MLP).
+Peter Norvig is the Director of Research at Google and famous for his textbook on AI titled
+“Artificial Intelligence: A Modern Approach“.
+In a 2016 talk he gave titled “Deep Learning and Understandability versus Software
+Engineering and Verification” he defined deep learning in a very similar way to Yoshua, focusing
+on the power of abstraction permitted by using a deeper network structure.
+a kind of learning where the representation you form have several levels of abstraction, rather
+than a direct input to output
+Why Call it “Deep Learning”?
+Why Not Just “Artificial Neural Networks”?
+
+Geoffrey Hinton is a pioneer in the field of artificial neural networks and co-published the
+first paper on the backpropagation algorithm for training multilayer perceptron networks.
+He may have started the introduction of the phrasing “deep” to describe the development of
+large artificial neural networks.
+He co-authored a paper in 2006 titled “A Fast Learning Algorithm for Deep Belief Nets” in
+which they describe an approach to training “deep” (as in a many layered network) of restricted
+Boltzmann machines.
+Using complementary priors, we derive a fast, greedy algorithm that can learn deep, directed
+belief networks one layer at a time, provided the top two layers form an undirected associative
+memory.
+This paper and the related paper Geoff co-authored titled “Deep Boltzmann Machines” on an
+undirected deep network were well received by the community (now cited many hundreds of
+times) because they were successful examples of greedy layer-wise training of networks, allowing
+many more layers in feedforward networks.
+In a co-authored article in Science titled “Reducing the Dimensionality of Data with Neural
+Networks” they stuck with the same description of “deep” to describe their approach to
+developing networks with many more layers than was previously typical.
+We describe an effective way of initializing the weights that allows deep autoencoder networks
+to learn low-dimensional codes that work much better than principal components analysis as a tool
+to reduce the dimensionality of data.
+In the same article, they make an interesting comment that meshes with Andrew Ng’s
+comment about the recent increase in compute power and access to large datasets that has
+unleashed the untapped capability of neural networks when used at larger scale.
+It has been obvious since the 1980s that backpropagation through deep autoencoders would be
+very effective for nonlinear dimensionality reduction, provided that computers were fast enough,
+data sets were big enough, and the initial weights were close enough to a good solution. All three
+conditions are now satisfied.
+In a talk to the Royal Society in 2016 titled “Deep Learning“, Geoff commented that Deep
+Belief Networks were the start of deep learning in 2006 and that the first successful application of
+this new wave of deep learning was to speech recognition in 2009 titled “Acoustic Modeling using
+Deep Belief Networks“, achieving state of the art results.
+It was the results that made the speech recognition and the neural network communities take
+notice, the use “deep” as a differentiator on previous neural network techniques that probably
+resulted in the name change.
+The descriptions of deep learning in the Royal Society talk are very backpropagation centric
+as you would expect. Interesting, he gives 4 reasons why backpropagation (read “deep learning”)
+did not take off last time around in the 1990s. The first two points match comments by Andrew
+Ng above about datasets being too small and computers being too slow.
+Deep Learning as Scalable Learning Across Domains
+Deep learning excels on problem domains where the inputs (and even output) are analog.
+Meaning, they are not a few quantities in a tabular format but instead are images of pixel data,
+documents of text data or files of audio data.
+Yann LeCun is the director of Facebook Research and is the father of the network
+architecture that excels at object recognition in image data called the Convolutional Neural
+
+Network (CNN). This technique is seeing great success because like multilayer perceptron
+feedforward neural networks, the technique scales with data and model size and can be trained
+with backpropagation.
+This biases his definition of deep learning as the development of very large CNNs, which
+have had great success on object recognition in photographs.
+In a 2016 talk at Lawrence Livermore National Laboratory titled “Accelerating
+Understanding: Deep Learning, Intelligent Applications, and GPUs” he described deep learning
+generally as learning hierarchical representations and defines it as a scalable approach to building
+object recognition systems:
+deep learning [is] … a pipeline of modules all of which are trainable. … deep because [has]
+multiple stages in the process of recognizing an object and all of those stages are part of the
+training”
+Deep Learning = Learning Hierarchical Representations
+Slide by Yann LeCun, all rights reserved.
+Jurgen Schmidhuber is the father of another popular algorithm that like MLPs and CNNs also
+scales with model size and dataset size and can be trained with backpropagation, but is instead
+tailored to learning sequence data, called the Long Short-Term Memory Network (LSTM), a type
+of recurrent neural network.
+We do see some confusion in the phrasing of the field as “deep learning”. In his 2014 paper
+titled “Deep Learning in Neural Networks: An Overview” he does comment on the problematic
+naming of the field and the differentiation of deep from shallow learning. He also interestingly
+describes depth in terms of the complexity of the problem rather than the model used to solve the
+problem.
+At which problem depth does Shallow Learning end, and Deep Learning begin? Discussions
+with DL experts have not yet yielded a conclusive response to this question. […], let me just define
+for the purposes of this overview: problems of depth > 10 require Very Deep Learning.
+Demis Hassabis is the founder of DeepMind, later acquired by Google. DeepMind made the
+breakthrough of combining deep learning techniques with reinforcement learning to handle
+complex learning problems like game playing, famously demonstrated in playing Atari games and
+the game Go with Alpha Go.
+In keeping with the naming, they called their new technique a Deep Q-Network, combining
+Deep Learning with Q-Learning. They also name the broader field of study “Deep Reinforcement
+Learning”.
+In their 2015 nature paper titled “Human-level control through deep reinforcement learning”
+they comment on the important role of deep neural networks in their breakthrough and highlight
+the need for hierarchical abstraction.
+To achieve this,we developed a novel agent, a deep Q-network (DQN), which is able to
+combine reinforcement learning with a class of artificial neural network known as deep neural
+networks. Notably, recent advances in deep neural networks, in which several layers of nodes are
+used to build up progressively more abstract representations of the data, have made it possible for
+artificial neural networks to learn concepts such as object categories directly from raw sensory
+data.
+
+Finally, in what may be considered a defining paper in the field, Yann LeCun, Yoshua
+Bengio and Geoffrey Hinton published a paper in Nature titled simply “Deep Learning“. In it, they
+open with a clean definition of deep learning highlighting the multi-layered approach.
+Deep learning allows computational models that are composed of multiple processing layers
+to learn representations of data with multiple levels of abstraction.
+Later the multi-layered approach is described in terms of representation learning and
+abstraction.
+Deep-learning methods are representation-learning methods with multiple levels of
+representation, obtained by composing simple but non-linear modules that each transform the
+representation at one level (starting with the raw input) into a representation at a higher, slightly
+more abstract level. […] The key aspect of deep learning is that these layers of features are not
+designed by human engineers: they are learned from data using a general-purpose learning
+procedure.
+This is a nice and generic a description, and could easily describe most artificial neural
+network algorithms. It is also a good note to end on.
+Summary
+In this post you discovered that deep learning is just very big neural networks on a lot more
+data, requiring bigger computers.
+Although early approaches published by Hinton and collaborators focus on greedy layerwise
+training and unsupervised methods like autoencoders, modern state-of-the-art deep learning is
+focused on training deep (many layered) neural network models using the backpropagation
+algorithm. The most popular techniques are:
+ Multilayer Perceptron Networks.
+ Convolutional Neural Networks.
+ Long Short-Term Memory Recurrent Neural Networks.
+I hope this has cleared up what deep learning is and how leading definitions fit together under
+the one umbrella.
+If you have any questions about deep learning or about this post, ask your questions in the
+comments below and I will do my best to answer them.
+
+

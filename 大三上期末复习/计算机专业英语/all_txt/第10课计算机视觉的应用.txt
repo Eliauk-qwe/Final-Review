@@ -1,0 +1,313 @@
+Lesson 10 The Applications of Computer Vision
+Irina Peregud
+
+The concept of computer vision was first introduced in the 1970s. The original ideas
+were exciting but the technology to bring them to life was just not there. Only in the recent
+years did the world witness a significant leap in technology that has put computer vision
+on the priority list of many industries.
+Since 2012, when the first significant breakthroughs in computer vision were made at
+the University of Toronto, computer vision tech has been improving exponentially.
+Convolutional neural networks (CNNs) in particular have become the neural network of
+choice for many data scientists as it requires very little pre-programming compared to
+other image processing algorithms. [1]In the last few years, CNNs have been successfully
+applied to identify faces, objects, and traffic signs as well as powering vision in robots and
+self-driving cars.[2]
+Greater access to images also contributed to the growing popularity of computer
+vision. Websites such as ImageNet make it possible to have almost instant access to
+images that can be used to train algorithms.[3] And this is only the beginning. The
+worldwide library of images and videos is growing every day. According to an analysis
+from Morgan Stanley, 3 million images are shared online every day through Snapchat,
+Facebook, Facebook Messenger, Instagram, and WhatsApp, and most of them are
+owned by Facebook.
+While computer vision was barely mentioned in the news only three years ago, 2017
+was truly the year of computer vision. According to CB Insights, the news coverage about
+the topic grew by more than 500% since 2015.
+
+The future of computer vision
+
+Computer vision is a booming industry that is being applied to many of our everyday
+products. E-commerce companies, like Asos, are adding visual search features to their
+websites to make the shopping experience smoother and more personalized. Apple
+unveiled their facial recognition feature with their newest iPhone, a technology that was
+made possible through their acquisitions of companies like PrimeSense, RealFace, and
+Faceshift.
+And more money is being invested in new ventures every year. AngelList, a U.S.
+based platform that connects startups and investors, lists 529 companies under the label
+of computer vision. The average valuation of these companies is at $5.2 M each. Many of
+these are in the process of raising between $5M and $10M in different stages of funding.
+It’s safe to say there is a lot of money being poured into computer vision development.
+So, why is computer vision gaining such popularity? Because of the potential gains
+that can be reaped from replacing a human with a computer in certain areas of our
+lives.[4]
+As human beings, we use our eyes and brains to analyze our visual surroundings.
+This feels natural to us and we do it pretty well. A computer, on the other hand, cannot do
+that automatically. It needs algorithms and data in order to learn what it’s “seeing”. It takes
+a lot of effort but once a computer learns how to do that, it can do it better than almost any
+human on earth.
+This can make processes faster and simpler by replacing any visual activity. Unlike
+humans, who can get overwhelmed or biased, a computer can see many things at once,
+in high detail, and analyze without getting “tired”. The accuracy of computer analysis can
+bring tremendous time savings and quality improvements, and thereby free up resources
+that require human interaction. So far, this can only be applied to simple processes only
+but many industries are successfully pushing the limits of what computer vision can do.
+
+Computer vision applications in different industries
+Computer vision technology is very versatile and can be adapted to many industries
+in very different ways. Some use cases happen behind the scenes, while others are more
+visible. Most likely, you have already used products or services enhanced by computer
+vision.
+
+Automotive
+Some of the most famous applications of computer vision has been done by Tesla
+with their Autopilot function. The automaker launched its driver-assistance system back in
+2014 with only a few features, such as lane centering and self-parking, but it’s set to
+accomplish fully self-driving cars sometime in 2018. [5]
+Features like Tesla’s Autopilot are possible thanks to startups such as Mighty AI,
+which offers a platform to generate accurate and diverse annotations on the datasets to
+train, validate, and test algorithms related to autonomous vehicles.[6]
+
+Retail
+
+Computer vision has made a splash in the retail industry as well. Amazon Go store
+opened up its doors to customers on January 22 this year. It’s a partially automated store
+that has no checkout stations or cashiers. By utilizing computer vision, deep learning, and
+sensor fusion customers are able to simply exit the store with products of their choice and
+get charged for their purchases through their Amazon account. The technology is not 100%
+perfect yet, as several official tests of the store’s technology showed that some items were
+left out of the final bill. However, it’s an impressive step in the right direction.
+A startup called Mashgin is working on a solution similar to Amazon Go. The
+company is working on a self-checkout kiosk that uses computer vision, 3D reconstruction,
+and deep learning to scan several items at the same time without the need of barcodes.
+The product claims to reduce check out time by up to 10x. Their main customers are
+cafeterias and dining halls operated by Compass Group.
+
+Financial services
+Although computer vision has not yet proved to be a disruptive technology in the
+world of insurance and banking, a few big players have implemented it in the onboarding
+of new customers. In 2016, a Spanish banking group BBVA, introduced a new way of
+signing up for their services. New customers could get a bank account within minutes by
+uploading a photo of their ID and a selfie. BBVA utilized computer vision technology to
+analyze the photos. Number26, an online bank based in Germany is also working on
+similar technology, planning to introduce it to their future clients late in 2018.
+
+Healthcare
+In healthcare, computer vision has the potential to bring in some real value. While
+computers won’t completely replace healthcare personnel, there is a good possibility to
+complement routine diagnostics that require a lot of time and expertise of human
+physicians but don’t contribute significantly to the final diagnosis.[7] This way computers
+serve as a helping tool for the healthcare personnel.
+For example, Gauss Surgical is producing a real-time blood monitor that solves the
+problem of inaccurate blood loss measurement during injuries and surgeries. The monitor
+comes with a simple app that uses an algorithm that analyses pictures of surgical sponges
+to accurately predict how much blood was lost during a surgery. This technology can save
+around $10 billion in unnecessary blood transfusions every year.
+One of the main challenges the healthcare system is experiencing is the amount of
+data that is being produced by patients. It’s estimated that healthcare related data is
+tripled every year. Today, we as patients rely on the knowledge bank of medical personnel
+to analyze all that data and produce a correct diagnosis. This can be difficult at times.
+Microsoft’s project InnerEye is working on solving parts of that problem by developing a
+tool that uses AI to analyze three-dimensional radiological images. The technology
+potentially can make the process 40 times quicker and suggest the most effective
+treatments.
+
+Image Source: Microsoft.com
+
+Challenges of applied computer vision
+As illustrated above, computer vision has come a long way in terms of what it can do
+for different industries. However, this field is still relatively young and prone to challenges.
+
+Not accurate enough for the real world
+One major aspect that seems to be the background for most of the challenges is the
+fact that computer vision is still not comparable to the human visual system, which is what
+it essentially tries to imitate.
+Computer vision algorithms can be quite brittle. A computer can only perform tasks it
+was trained to execute, and falls short when introduced to new tasks that require a
+different set of data.[8] For example, teaching a computer what a concept is hard but it
+necessary in order for it to learn by itself. A good example is the concept of a book. As
+kids, we know what a book is, and after a while can distinguish between a book, a
+magazine or a comic while understanding that they belong to the same overall category of
+items. For a computer, that learning is much more difficult. The problem is escalated
+further when we add e-books and audiobooks to the equation. As humans, we understand
+that all those items fall under the same concept of a book, while for a computer the
+parameters of a book and an audiobook are too different to be put into the same groups of
+items.
+In order to overcome such obstacles and function optimally, computer vision
+algorithms today require human involvement. Data scientists need to choose the right
+architecture for the input data type so that the network can automatically learn features.
+An architecture that is not optimal might produce results that have no value for the project.
+In some cases, an output of a computer vision algorithm can be enhanced with other
+types of data, such as audio and text, in order to produce highly accurate results.
+In other words, computer vision still lacks the high level of accuracy that is required to
+function optimally in the real, diverse world. As the development of this technology is still
+
+in progress, much tolerance for mistakes is required from the data science teams working
+on it.
+
+Lack of high-quality data
+Neural networks used for computer vision applications are easier to train than ever
+before but that requires a lot of high-quality data. This means that the algorithms need a
+lot of data that is specifically related to the project in order to produce good results.
+Despite the fact that images are available online in bigger quantities than ever, the
+solution to many real-world problems calls for high-quality labeled training data. [9]That
+can get rather expensive because the labeling has to be done by a human being.
+Let’s take the example of Microsoft’s project InnerEye, a tool utilizes computer vision
+to analyze radiological images. The algorithm behind this most likely requires
+well-annotated images where different physical anomalies of the human body are clearly
+labeled. Such work needs to be done by a radiologist with experience and a trained eye.
+According to Glassdoor, an average base salary for a radiologist is $290.000 a year, or
+just short of $200 an hour. Given that around 4-5 images can be analyzed per hours, and
+an adequate data set could contain thousands of them, proper labeling of images can get
+very expensive.
+In order to combat this issue, data scientists sometimes use pre-trained neural
+networks that were originally trained on millions of pictures as a base model. In the
+absence of good data, it’s an adequate way to get better results. However, the algorithms
+can learn about new objects only by “looking” at the real-world data.
+
+Key takeaways
+Now that the technology has finally caught up the original ideas of computer vision
+pioneers from the 70s, we are seeing this technology being implemented in many different
+industries. Both big players, like Facebook, Tesla, and Microsoft, as well as small startups,
+are finding new ways how computer vision software can make banking, driving, and
+healthcare better.
+The main benefit of computer vision is the high accuracy with which it can replace
+human vision if trained correctly. There are a number of processes that today are done by
+people that can be replaced by artificial intelligence applications and eliminate mistakes
+due to tiredness, save time and cut costs significantly.
+As great as computer vision algorithms are today, they still suffer from some big
+challenges. The first is lack of well-annotated images to train the algorithms to perform
+optimally, and the second being lack of accuracy when applied to real-world images
+different from the ones from the training dataset.
+
+Vocabularies and phrases:
+1. exponentially adv. 以指数方式地
+2. Convolutional neural networks
+卷积神经网络
+3. booming
+adj. 兴旺的，繁荣的；大受欢迎的
+4. E-commerce
+n. 电子商务
+
+5. acquisition
+6. pour into
+7. reap
+8. algorithm
+9. overwhelmed
+10. biased
+11. versatile
+12. make a splash
+13. impressive
+14. kiosk
+15. reconstruction
+16. cafeteria
+17. injury
+18. surgery
+19. As illustrated above
+20. imitate
+21. brittle
+22. comic
+23. escalate
+24. parameter
+
+n. 兼并，购并；获得，所获之物
+滚滚涌入
+v. 收获，获得；收割
+n. 算法，运算法则
+adj. 不知所措的
+adj. 有偏见的；结果偏倚的，有偏的
+adj. 多才多艺的；通用的，万能的；多面手的
+引起轰动
+adj. 感人的；令人钦佩的；给人以深刻印象的
+自助服务终端
+n. 再建，重建；
+n. 自助餐厅
+n. 伤害，伤痛，受伤
+n. 外科手术
+正如上文所述
+v. 模仿，仿效；仿造，仿制
+adj. 易碎的，脆弱的
+n. 连环漫画
+v.逐步升高，逐步升级
+n. 参数；系数；参量
+
+Important sentences
+[1] Convolutional neural networks (CNNs) in particular have become the neural
+network of choice for many data scientists as it requires very little pre-programming
+compared to other image processing algorithms.
+卷积神经网络（CNNs）尤其成为许多数据科学家选取的神经网络，因为与其他图像处
+理算法相比，它只需要很少的预编程。
+[2] In the last few years, CNNs have been successfully applied to identify faces,
+objects, and traffic signs as well as powering vision in robots and self-driving cars.
+在过去的几年中，CNNs 已经成功地应用于识别人脸、物体和交通标志，以及为机器人
+和自动驾驶汽车提供视觉处理。
+[3]Greater access to images also contributed to the growing popularity of computer
+vision. Websites such as ImageNet make it possible to have almost instant access to
+images that can be used to train algorithms.
+
+对图像更多的访问也促进了计算机视觉的日益流行。像 ImageNet 这样的网
+站让几乎可以立即访问那些可以用来训练算法的图像成为可能。
+[4]So, why is computer vision gaining such popularity? Because of the potential gains
+that can be reaped from replacing a human with a computer in certain areas of our lives.
+那么，为什么计算机视觉如此受欢迎呢？因为在我们生活的某些领域用电脑代替人可以
+获得潜在的收益。
+[5]The automaker launched its driver-assistance system back in 2014 with only a few
+features, such as lane centering and self-parking, but it’s set to accomplish fully
+self-driving cars sometime in 2018.
+
+这家汽车制造商在 2014 年推出了驾驶员辅助系统，只有一些功能，比如偏
+移检测和自动停车，但它将在 2018 年的某个时候实现完全自动驾驶汽车。
+[6]Features like Tesla’s Autopilot are possible thanks to startups such as Mighty AI,
+which offers a platform to generate accurate and diverse annotations on the datasets to
+train, validate, and test algorithms related to autonomous vehicles.
+特斯拉的自动驾驶系统之所以成为可能，这要归功于如 Mighty AI 等创始公司，该公司
+提供了一个平台，可以在数据集上生成精确和多样的注释，用于培训、验证和测试与自动驾
+驶汽车相关的算法。
+[7]While computers won’t completely replace healthcare personnel, there is a good
+possibility to complement routine diagnostics that require a lot of time and expertise of
+human physicians but don’t contribute significantly to the final diagnosis.
+虽然计算机不能完全取代卫生保健人员，但很有可能补充花费医生大量时间和经历的常
+规诊断，这种常规诊断对最终诊断结果不起决定作用。
+[8]A computer can only perform tasks it was trained to execute, and falls short when
+introduced to new tasks that require a different set of data.
+计算机只能执行被训练来执行的任务，当引入需要不同数据集的新任务时，它就会失败。
+[9]Despite the fact that images are available online in bigger quantities than ever, the
+solution to many real-world problems calls for high-quality labeled training data.
+尽管网上的图像数量比以往任何时候都多，但许多现实问题的解决方案需要高质量的标
+记训练数据。
+
+Questions and Answers:
+(1) According to " The future of computer vision "，which statements are right？（ ）
+A) a computer can analyze our visual surroundings automatically.
+B) a computer needs algorithms and data in order to learn what it's "seeing".
+C) a computer has the potential to understand the landscape better than people.
+D) a computer can't understand the world better than people.
+(2) Which of the following are true（ ）
+A) Tesla’s fully self-driving cars have been completed in 2014.
+B) Amazon Go store has no checkout stations or cashiers.
+C) Customers of Amazon Go store don't need to carry pocket change.
+D) The technology of Amazon Go is 100% perfect.
+(3) Which of the following are true（ ）
+A) Customers can get their bank accounts using computer vision technology in a
+Spanish bank.
+B) Computer vision can help medical professionals with routine diagnostics.
+C) Gauss Surgical can help surgeons during a surgery.
+D) InnerEye can save around $10 billion in unnecessary blood transfusions every
+year.
+(4) According to " Challenges of applied computer vision"，which statements are right？（ ）
+A) Computer vision is more accurate than human vision systems.
+B) Computer vision algorithms can be quite brittle.
+C) It's easy to teach computers to understand the concept of books.
+D) Computer vision algorithms today require human involvement.
+
+(5) According to " Challenges of applied computer vision"，which statements are right？（ ）
+A) High-quality labeled training data is a lot as there are plenty of images on the
+web.
+B) Neural network is a common training algorithm for computer vision
+C) In Microsoft’s project InnerEye, well-annotated images need to be labeled by a
+radiologist with experience.
+D) Proper labeling of images is very expensive.
+
+Problerms:
+1. Can you list other applications of computer vision?
+2. What are the challenges of applied computer vision? How to solve them?
+
+

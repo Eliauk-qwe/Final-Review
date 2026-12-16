@@ -1,0 +1,299 @@
+Lesson 11 Big Data Analytics: Concepts, Technologies, and
+Applications
+Hugh J. Watson
+Department of MIS, University of Georgia
+This article is an excerpt of Tutorial: Big Data Analytics: Concepts, Technologies, and Applications
+
+1 Introduction
+Big data and analytics are hot topics in both the popular and business press. Today, many
+organizations are collecting, storing, and analyzing massive amounts of data. This data is
+commonly referred to as “big data” because of its volume, the velocity with which it arrives, and
+the variety of forms it takes. Big data is creating a new generation of decision support data
+management. Businesses are recognizing the potential value of this data and are putting the
+technologies, people, and processes in place to capitalize on the opportunities. A key to deriving
+value from big data is the use of analytics. Collecting and storing big data creates little value; it is
+only data infrastructure at this point. It must be analyzed and the results used by decision makers
+and organizational processes in order to generate value.
+Big data and analytics are intertwined, but analytics is not new. Many analytic techniques,
+such as regression analysis, simulation, and machine learning, have been available for many years.
+Even the value in analyzing unstructured data such as e-mail and documents has been well
+understood. What is new is the coming together of advances in computer technology and software,
+new sources of data (e.g., social media), and business opportunity. This confluence has created the
+current interest and opportunities in big data analytics. It is even spawning a new area of practice
+and study called “data science” that encompasses the techniques, tools, technologies, and
+processes for making sense out of big data.
+Big data is creating new jobs and changing existing ones. Gartner predicts that by 2015 the
+need to support big data will create 4.4 million IT jobs globally, with 1.9 million of them in the
+U.S. For every IT job created, an additional three jobs will be generated outside of IT. Big data is
+also creating a high demand for people who can analyze and use big data.
+At a high level, the requirements for organizational success with big data analytics are the
+same as those for business intelligence (BI) in general. At a deeper level, however, there are many
+nuances that are important and need to be considered by organizations that are getting into big
+data analytics[1]. For example, organizational culture, data architecture, analytical tools, and
+personnel issues must be considered. Of particular interest to information technology (IT)
+professionals are the new technologies, platforms, and approaches that are being used to store and
+analyze big data.
+Governments and companies are able to integrate personal data from numerous sources and
+learn much of what you do, where you go, who your friends are, and what your preferences are.
+Although this leads to better service (and profits for companies), it also raises privacy concerns.
+There are few legal restrictions on what big data companies such as Facebook and Google can do
+with the data they collect.
+In this article, we first consider the nature and sources of big data. Next, we look at the
+history of analytics, the various kinds of analytics, and how they are used with big data.
+
+2. WHAT IS BIG DATA
+
+From an evolutionary perspective, big data is not new. A major reason for creating data
+warehouses in the 1990s was to store large amounts of data. Back then, a terabyte was considered
+big data. Teradata, a leading data warehousing vendor, used to recognize customers when their
+data warehouses reached a terabyte. Today, Teradata has more than 35 customers, such as
+Wal-Mart and Verizon, with data warehouses over a petabyte in size. eBay captures a terabyte of
+data per minute and maintains over 40 petabytes, the most of any company in the world.
+So what is big data? One perspective is that big data is more and different kinds of data than
+is easily handled by traditional relational database management systems (RDBMSs). Some people
+consider 10 terabytes to be big data, but any numerical definition is likely to change over time as
+organizations collect, store, and analyze more data.
+Another useful perspective is to characterize big data as having high volume, high velocity,
+and high variety:
+High volume—the amount or quantity of data
+High velocity—the rate at which data is created
+High variety—the different types of data
+In short, “big data” means there is more of it, it comes more quickly, and comes in more
+forms.
+Both of these perspectives are reflected in the following definition:
+Big data is a term that is used to describe data that is high volume, high velocity, and/or high
+variety; requires new technologies and techniques to capture, store, and analyze it; and is used to
+enhance decision making, provide insight and discovery, and support and optimize processes[2].
+It is important to understand that what is thought to be big data today won’t seem so big in
+the future. Many data sources are currently untapped—or at least underutilized. For example,
+every customer e-mail, customer-service chat, and social media comment may be captured, stored,
+and analyzed to better understand customers’ sentiments. Web browsing data may capture every
+mouse movement in order to better understand customers’ shopping behaviors. Radio frequency
+identification (RFID) tags may be placed on every single piece of merchandise in order to assess
+the condition and location of every item.
+
+3. BIG DATA SOURCES
+Big data has many sources. For example, every mouse click on a web site can be captured in
+Web log files and analyzed in order to better understand shoppers’ buying behaviors and to
+influence their shopping by dynamically recommending products. Social media sources such as
+Facebook and Twitter generate tremendous amounts of comments and tweets. This data can be
+captured and analyzed to understand, for example, what people think about new product
+introductions. Machines, such as smart meters, generate data. These meters continuously stream
+data about electricity, water, or gas consumption that can be shared with customers and combined
+with pricing plans to motivate customers to move some of their energy consumption, such as for
+washing clothes, to non-peak hours. There is a tremendous amount of geospatial (e.g., GPS) data,
+such as that created by cell phones, that can be used by applications like Four Square to help you
+know the locations of friends and to receive offers from nearby stores and restaurants. Image,
+voice, and audio data can be analyzed for applications such as facial recognition systems in
+security systems.
+
+4. BIG DATA ANALYTICS
+By itself, stored data does not generate business value, and this is true of traditional databases,
+
+data warehouses, and the new technologies such as Hadoop for storing big data. Once the data is
+appropriately stored, however, it can be analyzed, which can create tremendous value. A variety of
+analysis technologies, approaches, and products have emerged that are especially applicable to big
+data, such as in-memory analytics, in-database analytics, and appliances
+It is helpful to recognize that the term analytics is not used consistently; it is used in at least
+three different yet related ways. A starting point for understanding analytics is to explore its roots.
+Decision support systems (DSS) in the 1970s were the first systems to support decision making .
+DSS came to be used as a description for an application and an academic discipline. Over time,
+additional decision support applications such as executive information systems, online analytical
+processing (OLAP), and dashboards/scorecards became popular. Then in the 1990s, Howard
+Dresner, an analyst at Gartner, popularized the term business intelligence. A typical definition is
+that “BI is a broad category of applications, technologies, and processes for gathering, storing,
+accessing, and analyzing data to help business users make better decisions”. With this definition,
+BI can be viewed as an umbrella term for all applications that support decision making, and this is
+how it is interpreted in industry and, increasingly, in academia. BI evolved from DSS, and one
+could argue that analytics evolved from BI (at least in terms of terminology). Thus, analytics is an
+umbrella term for data analysis applications. BI can also be viewed as “getting data in” (to a data
+mart or warehouse) and “getting data out” (analyzing the data that is stored). A second
+interpretation of analytics is that it is the “getting data out” part of BI. The third interpretation is
+that analytics is the use of “rocket science” algorithms (e.g., machine learning, neural networks) to
+analyze data.
+
+5. EXAMPLES OF BIG DATA ANALYTICS
+Let us consider several examples of companies that are using big data analytics. The
+examples illustrate the use of different sources of big data and the different kinds of analytics that
+can be performed.
+Introducing a New Coffee Product at Starbucks
+Starbucks was introducing a new coffee product but was concerned that customers would
+find its taste too strong. The morning that the coffee was rolled out, Starbucks monitored blogs,
+Twitter, and niche coffee forum discussion groups to assess customers’ reactions. By mid-morning,
+Starbucks discovered that although people liked the taste of the coffee, they thought that it was too
+expensive. Starbucks lowered the price, and by the end of the day all of the negative comments
+had disappeared.
+Compare this fast response with a more traditional approach of waiting for the sales reports
+to come in and noticing that sales are disappointing. A next step might be to run a focus group to
+discover why. Perhaps in several weeks Starbucks would have discovered the reason and
+responded by lowering the price.
+Drilling for Oil at Chevron
+Each drilling miss in the Gulf of Mexico costs Chevron upwards of $100 million. To improve
+its chances of finding oil, Chevron analyzes 50 terabytes of seismic data. Even with this, the odds
+of finding oil have been around 1 in 5. In the summer of 2010, because of BP’s Gulf oil spill, the
+federal government suspended all deep water drilling permits. The geologists at Chevron took this
+time to seize the opportunity offered by advances in computing power and storage capacity to
+refine their already advanced computer models. With these enhancements, Chevron has improved
+the odds of drilling a successful well to nearly 1 in 3, resulting in tremendous cost savings.
+
+Monitoring Trucks at U.S. Xpress
+U.S. Xpress is a transportation company. Its cabs continuously stream more than 900 pieces
+of data related to the condition of the trucks and their locations. This data is stored in the cloud
+and analyzed in various ways, with information delivered to various users, from drivers to senior
+executives, on iPads and other tablet computers. For example, when a sensor shows that a truck is
+low on fuel, the driver is directed to a filling station where the price is low. If a truck appears to
+need maintenance, drivers are sent to a specific service depot. Routes and destinations are changed
+to ensure that orders are delivered on time.
+Trucks experience necessary and unavoidable idle time. An example of the former is when a
+truck is stuck in traffic and nothing can be done about it. An example of the latter is when a driver
+stops for lunch in the winter and keeps the truck running in order to keep the cab warm. By
+monitoring its trucks, U.S. Xpress can tell which is which, and has saved millions in fuel costs and
+reduced emissions into the environment by incenting its drivers to reduce avoidable idle time.
+Targeting Customers at Target
+Target received considerable attention in publications such as the New York Times and
+Forbes for mining data to identify women who are pregnant. How did Target identify pregnant
+women? To build its predictive models, Target focused on women who had signed up for the baby
+registry—an excellent indicator that they were pregnant. They then compared the women’s
+purchasing behavior with the purchasing behavior of all Target customers. Twenty-five variables
+were found useful for identifying this market segment—pregnant women—and when their babies
+were due. The variables included buying large quantities of unscented lotions; supplements such
+as calcium, magnesium, and zinc; scent-free soaps; extra large bags of cotton balls; hand sanitizers;
+and washcloths. Using these variables, pregnancy predictive models were built and used to score
+the likelihood that a woman was pregnant and when she was likely to deliver. For example,
+pregnant women tend to buy hand sanitizers and washcloths as they get close to their delivery date.
+Target used these predictions to identify which women who was pregnant and sent specific
+coupons.
+The story continues, however, with another public-relations nightmare. Soon afterward,
+Target received unfavorable press for predicting engagements. Target was sending out invitations
+to join its bridal registry before sons and daughters told their parents they were engaged.
+In response to the negative press, Target no longer sends out only pregnancy-related coupons,
+but mixes in others, such as for lawnmowers. Target is also much more guarded in what
+information it shares about its data mining activities. While Target’s data mining is legal, it strikes
+many people as creepy, if not inappropriate.
+
+6. THE BENEFITS OF BIG DATA ANALYTICS
+As has been discussed, collecting and storing big data does not create business value. Value
+is created only when the data is analyzed and acted on. As the Starbucks, Chevron, and U.S.
+Xpress examples show, the benefits from big data analytics can be varied, substantial, and the
+basis for competitive advantage. Because of its potential benefits, some people add a fourth V to
+the characteristics of big data: high value. This value is realized, however, only when an
+organization has a carefully thought out and executed big data strategy.
+Research shows the benefits of using data and analytics in decision making. One study of 179
+large publicly traded firms found that companies that have adopted data-driven decision making
+have output and productivity that is 5% to 6% higher than that of other firms. The relationship
+
+extends to other performance measures such as asset utilization, return on equity, and market
+value. In 2010, the MIT Sloan Management Review, in collaboration with the IBM Institute for
+Business Value, surveyed a global sample of nearly 3,000 executives. Among the findings were
+that topperforming organizations use analytics five times more than do lower performers, and that
+37% of the respondents believe that analytics creates a competitive advantage. A follow-up study
+in 2011 found that the percentage of respondents who reported that the use of analytics was
+creating a competitive advantage rose to 58%, which is a 57% increase. Although these studies do
+not focus exclusively on big data, they do show the positive relationships between data-driven
+decision making, organizational performance, and competitive position.
+A TechAmerica report describes the following scenario of a world that is benefiting from big
+data analytics:
+Imagine a world with an expanding population but a reduced strain on services and
+infrastructure; dramatically improved health care outcomes with greater efficiency and less
+investment; intensified threats to public safety and national borders, but greater levels of security;
+more frequent and intense weather events, but greater accuracy in prediction and management.
+Imagine a world with more cars, but less congestion; more insurance claims but less fraud; fewer
+natural resources, but more abundant and less expensive energy. The impact of big data has the
+potential to be as profound as the development of the Internet itself[3].
+This scenario may be optimistic, but it suggests uses of big data analytics that are being
+aggressively pursued.
+Vocabulary
+1. analytics n. 分析学
+2. intertwined adj. 缠绕的；错综复杂的
+3. regression analysis 回归分析
+4. spawn v. 大量生成
+5. nuances n. 细微差别
+6. untapped adj. 未开发的；未使用的
+7. underutilize vt. 未充分使用
+8. sentiment n. 感情，情绪
+9. merchandise n. 商品；货物
+10. drilling n. 钻孔
+11. seismic adj. 地震的；因地震而引起的
+12. odds n. 几率；胜算
+13. BP’s Gulf oil spill 英国石油公司的墨西哥湾漏油事件
+（British Petroleum）
+14. suspend vt. 延缓，推迟，使暂停
+15. reduced emission 减少挥发物排放
+16. incent vt. 激励
+
+BP
+
+abbr. 英国石油公司
+
+Important Sentences
+[1] At a high level, the requirements for organizational success with big data analytics are
+the same as those for business intelligence (BI) in general. At a deeper level, however,
+there are many nuances that are important and need to be considered by organizations
+that are getting into big data analytics.在高度上，总体上说，组织进行大数据分析从
+
+而获得成功的要求与商业智能（BI）的要求相同。然而在深度上，存在有许多细微
+的差别，而这些细微的差别很重要并且需要被那些正在进行大数据分析的组织认真
+思考。
+[2] Big data is a term that is used to describe data that is high volume, high velocity, and/or
+high variety; requires new technologies and techniques to capture, store, and analyze it;
+and is used to enhance decision making, provide insight and discovery, and support and
+optimize processes.大数据是一个术语，用来描述数据的大容量，高速度，和/或多样
+性；需要新技术和新方法来获取、存储、和分析；用于提高决策，提供洞察、发现、
+支撑和优化处理流程。
+[3] Imagine a world with an expanding population but a reduced strain on services and
+infrastructure; dramatically improved health care outcomes with greater efficiency and
+less investment; intensified threats to public safety and national borders, but greater
+levels of security; more frequent and intense weather events, but greater accuracy in
+prediction and management. Imagine a world with more cars, but less congestion; more
+insurance claims but less fraud; fewer natural resources, but more abundant and less
+expensive energy. The impact of big data has the potential to be as profound as the
+development of the Internet itself. 想象这样的一个世界，人口爆炸式增长，但是服务和
+基础设施的压力确在减少；显著提高医疗效果的同时具有更高的效率和更少的投资；
+公共安全和国界安全越来越受到威胁，但人们却享有更高层次的安全；更频繁和剧烈
+的天气事件，但更好的准确性预测和管理；想象一个世界拥有更多的车，但是更少的
+拥堵；更多的保险索赔，更少欺诈；更少的自然资源，但更丰富和更便宜的能源。大
+数据影响有潜力和因特网本身的发展一样深远。
+
+Questions and Answers:
+（1）Why is the data commonly referred to as “big data”?（
+）
+A) because of its volume
+B) because the velocity with which it arrives
+C) because the important of the information
+D) because of the variety of forms it takes
+（2）Which are true about “big data”?（
+）
+A) big data is a new technology
+B) big data is more and different kinds of data than is easily handled by traditional
+relational database management systems
+C) any numerical definition of “big data”is likely to change over time
+D) big data means there is more of it, it comes more quickly, and comes in more
+forms
+（3）Which of the following are the sources of big data?（
+）
+A) Web site
+B) Social media
+C) Machines
+D) GPS data
+（4）Which descriptions are right about BI ?（
+）
+
+A) BI is a broad category of applications, technologies, and processes for gathering,
+storing, accessing, and analyzing data to help business users make better decisions
+B) BI can be viewed as an umbrella term for all applications that support decision
+making
+C) BI evolved from DSS
+D) BI can also be viewed as “getting data in” and “getting data out”
+（5）Which are belong to the examples of big data analytic ?（
+）
+A) Starbucks use data analysis to test the taste of a new coffee is suitable for the
+public
+B) To improve its chances of finding oil at Chevron
+C) U.S. Xpress can monitor trucks
+D) Targeting Customers at Target
+Problems:
+1.What is big data?
+2.What are the big data analysis method?
+3.Think about, which practical problems can we use the big data analysis to solve?
+
+
